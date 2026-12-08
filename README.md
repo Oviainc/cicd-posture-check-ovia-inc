@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the CI/CD compromise posture checker, built by OVIA: a local, offline posture checker for a GitHub organisation and the CI configuration around it, working from an inventory the operator exports and supplies, covering members, tokens, repositories and workflow configuration. Nothing supplied to the checker leaves the machine.
 
