@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le vérificateur de posture de compromission CI/CD, construit par OVIA : un vérificateur de posture local et hors ligne pour une organisation GitHub et la configuration CI qui l'entoure, travaillant à partir d'un inventaire que l'opérateur exporte et fournit, couvrant les membres, les jetons, les dépôts et la configuration des flux de travail. Rien de ce qui est fourni au vérificateur ne quitte la machine.
 
