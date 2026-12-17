@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 Este repositorio contiene el verificador de postura frente a compromisos CI/CD, creado por OVIA: un verificador de postura local y sin conexión para una organización de GitHub y la configuración CI que la rodea, que trabaja a partir de un inventario que el operador exporta y suministra, y que abarca miembros, tokens, repositorios y configuración de flujos de trabajo. Nada de lo suministrado al verificador sale de la máquina.
 
