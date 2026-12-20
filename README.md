@@ -1,5 +1,24 @@
 # CI/CD Posture Check, an OVIA original
 
+Score the CI/CD security posture of a GitHub organisation from an exported inventory of members, tokens, repositories and workflows.
+
+Sample output, weak-posture sample (trimmed):
+
+```text
+[FLAG] Single-account blast radius
+       (critical) SSO is not enforced for the organisation...
+       (critical) owner a.founder holds standing owner access with
+       two-factor authentication disabled...
+[FLAG] Unprotected release paths
+       (critical) Repo backend-api: unprotected default branch
+       combined with zero required reviews...
+Score: 0 of 8 checks passed.
+Findings: 6 critical, 14 high, 5 medium, 0 unknown.
+Overall: FINDINGS TO CLOSE
+```
+
+Run it: `python3 cicd_posture_check.py --inventory samples/weak-posture-org.json`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
