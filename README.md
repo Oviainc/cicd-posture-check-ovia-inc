@@ -263,7 +263,7 @@ Got questions?
 
 ## The checker fleet
 
-Eleven single-purpose checkers, each one free to run and read, each one the front door of a managed OVIA review:
+Twelve single-purpose checkers, each one free to run and read, each one the front door of a managed OVIA review:
 
 - [agent-skill-vet](https://github.com/Oviainc/agent-skill-vet-ovia-inc): vet an agent skill before install, without running it.
 - [java4shell-check](https://github.com/Oviainc/java4shell-check-ovia-inc): find Log4Shell exposure in Java estates.
@@ -276,5 +276,6 @@ Eleven single-purpose checkers, each one free to run and read, each one the fron
 - [pqc-inventory-check](https://github.com/Oviainc/pqc-inventory-check-ovia-inc): inventory cryptography for the post-quantum move.
 - [router-exposure-check](https://github.com/Oviainc/router-exposure-check-ovia-inc): check router exposure from the outside.
 - [netscaler-check](https://github.com/Oviainc/netscaler-check-ovia-inc): check NetScaler posture against current advisories.
+- [estate-posture-check](https://github.com/Oviainc/estate-posture-check-ovia-inc): score a whole estate security posture from an operator-supplied inventory.
 
-Licensing: developed by OVIA; OVIA retains all licensing rights. Commercial coverage is licensed directly by OVIA on licence-fee or monthly terms. The tool itself is not sold.
+Licensing: Free to run and read. Anyone may download, run and read this checker, including inside a company, at no charge. Redistribution, resale, hosting as a service, and embedding in a paid product need a written OVIA licence. Licensed estate coverage, updated builds and triage across a full estate are paid. Copyright OVIA. All other rights reserved.

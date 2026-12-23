@@ -152,4 +152,4 @@ python3 -m unittest test_cicd_posture_check -v
 
 ¿Tiene preguntas?
 
-Licencias: desarrollado por OVIA; OVIA conserva todos los derechos de licencia. La cobertura comercial la licencia directamente OVIA en condiciones de tarifa de licencia o mensuales. La herramienta en sí no se vende.
+Licencia: gratuito para ejecutar y leer. Cualquiera puede descargar, ejecutar y leer esta herramienta, incluso dentro de una empresa, sin coste alguno. La redistribución, la reventa, el alojamiento como servicio y la integración en un producto de pago requieren una licencia escrita de OVIA. La cobertura de parque bajo licencia, las versiones actualizadas y la clasificación en todo un parque son de pago. Copyright OVIA. Todos los demás derechos reservados.
