@@ -278,4 +278,6 @@ Twelve single-purpose checkers, each one free to run and read, each one the fron
 - [netscaler-check](https://github.com/Oviainc/netscaler-check-ovia-inc): check NetScaler posture against current advisories.
 - [estate-posture-check](https://github.com/Oviainc/estate-posture-check-ovia-inc): score a whole estate security posture from an operator-supplied inventory.
 
+Listed in [awesome-cyber-security](https://github.com/okhosting/awesome-cyber-security/pull/128).
+
 Licensing: Free to run and read. Anyone may download, run and read this checker, including inside a company, at no charge. Redistribution, resale, hosting as a service, and embedding in a paid product need a written OVIA licence. Licensed estate coverage, updated builds and triage across a full estate are paid. Copyright OVIA. All other rights reserved.
